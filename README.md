@@ -20,6 +20,7 @@ Everything is written in **Rust**. The goal is clean, idiomatic, well-tested cod
 ---
 
 ## Repository layout
+```
 AOC2026/
     ├── rustfinity/
     │ ├── aor-2026-1/ # Rustfinity — Advent of Rust, day 1
@@ -30,7 +31,7 @@ AOC2026/
     │ ├── day-02/
     │ └── ...
     └── .gitignore
-
+```
 
 > Each challenge lives in its own crate so puzzles stay isolated and easy to run independently.
 
